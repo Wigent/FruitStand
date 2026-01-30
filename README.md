@@ -32,6 +32,8 @@ To introduce a new pricing rule, create a new Decorator that extends PriceCalcul
 
 The decorator is then integrated in Program.cs by wrapping the existing IPriceCalculator. This allows the new rule to be applied without modifying existing pricing logic.
 
+Any fruit that is included in a discount should be added in appsettings.json with the corresponding logic (e.g., Cherry has a 10% discount for purchase of more than 2Kg).
+
 ## Running the API
 
 1. Run:
