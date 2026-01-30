@@ -1,0 +1,6 @@
+@FruitStand_HostAddress = http://localhost:5177
+
+GET {{FruitStand_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
